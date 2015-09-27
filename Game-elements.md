@@ -33,7 +33,7 @@ How does movement work?
 - Do we switch between different movement systems on different scales?
 - Does distance even matter with the FTL drive?
 - What are locations? The solar systems, the individual planets, moons and bases, rooms within a structure like a base or ship or building? What ganularity are we using and what systems underly it in terms of game mechanics?
-- How is location information transmitted to the clients? What commands will cause which changes?
+- How is location information transmitted to the clients? What commands will cause which changes?  
 #### Combat
 - Is PvP combat possible? How would that work?
 - Can PvE combat be realtime? How would that work?
